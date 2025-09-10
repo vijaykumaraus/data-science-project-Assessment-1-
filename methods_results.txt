@@ -1,0 +1,35 @@
+
+Methods
+-------
+Two datasets were analysed to investigate whether bats perceive rats as potential predators 
+(Investigation A) and whether such behaviours vary seasonally (Investigation B).
+
+Dataset 1 (bat landings): Key outcomes were 'bat_landing_to_food' (avoidance) 
+and 'reward' (foraging success). The column 'risk' classified bat behaviour into 
+'Risk-avoidance' (0) and 'Risk-taking' (1). All rows in this dataset represent 
+landings that occurred when rats were present.
+
+Dataset 2 (30-min periods): 'bat_landing_number' was used as a measure of activity/vigilance, 
+and 'rat_minutes' was converted into a binary grouping (0 = no rats, >0 = rats present). 
+Seasons were derived from the study-month codes (0–2 = Winter, 3–6 = Spring).
+
+Data cleaning: missing values were dropped (logged above), risk and rat presence 
+were normalised into categorical labels, and seasons were engineered. 
+Statistical analysis included descriptive summaries, independent samples t-tests, 
+Mann–Whitney U tests, and two-way ANOVA models for seasonal effects. 
+Boxplots were generated for visual interpretation.
+
+
+
+Results
+-------
+Investigation A:
+The comparison of behavioural groups and rat presence produced the following outcomes:
+- Dataset1: bat_landing_to_food: Mean(Group 0) = 7.12, Mean(Group 1) = 16.39, Welch t-test p = 0.0000, Mann–Whitney p = 0.0000
+- Dataset1: reward: Mean(Group 0) = 0.84, Mean(Group 1) = 0.22, Welch t-test p = 0.0000, Mann–Whitney p = 0.0000
+- Dataset2: bat_landing_number: Mean(Group 0) = 33.61, Mean(Group 1) = 27.67, Welch t-test p = 0.0000, Mann–Whitney p = 0.0000
+
+Investigation B:
+Dataset 1 (bat_landing_to_food) showed significant seasonal effects or interactions; Dataset 2 (bat_landing_number) showed significant seasonal effects or interactions.
+These findings provide evidence that bats adjust their vigilance and 
+foraging strategies depending on predation risk and seasonal context.
